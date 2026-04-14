@@ -1,0 +1,13 @@
+[
+  {
+    "id": 1,
+    "titulo": "Cien años de soledad",
+    "autor": "Gabriel García Márquez",
+    "genero": "Realismo mágico",
+    "isbn": "978-84-376-0494-7",
+    "año": 1967,
+    "ejemplares_total": 3,
+    "ejemplares_disponibles": 2,
+    "imagen": ""
+  }
+]

@@ -1,0 +1,12 @@
+[
+  {
+    "id": 1,
+    "libro_id": 1,
+    "usuario_id": 1,
+    "fecha_prestamo": "2025-04-01",
+    "fecha_devolucion_esperada": "2025-04-15",
+    "fecha_devolucion_real": null,
+    "devuelto": false,
+    "multa": 0
+  }
+]
